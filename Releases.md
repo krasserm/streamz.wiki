@@ -1,0 +1,1 @@
+* [0.2](https://github.com/krasserm/streamz/issues?q=milestone%3A0.2+is%3Aclosed)
